@@ -1,10 +1,10 @@
 :root {
   color-scheme: light;
-  --ink: #11223a;
+  --ink: #001538;
   --muted: #435870;
   --line: #d8e3eb;
-  --blue: #18447b;
-  --teal: #126960;
+  --blue: #004de4;
+  --teal: #004de4;
   --paper: #f4f7fa;
 }
 * {
@@ -38,7 +38,7 @@ a:hover {
   text-decoration-thickness: 0.15em;
 }
 a:focus-visible {
-  outline: 3px solid #e77625;
+  outline: 3px solid #004de4;
   outline-offset: 5px;
 }
 .skip {
@@ -75,27 +75,8 @@ header {
   text-decoration: none;
   white-space: nowrap;
 }
-.wordmark {
-  font-size: 1.46rem;
-  font-weight: 800;
-  letter-spacing: -0.055em;
-}
-.brand-name {
-  font-size: 1rem;
-  color: var(--muted);
-  font-weight: 550;
-}
-.mark {
-  display: grid;
-  place-items: center;
-  background: #12283f;
-  color: #9de4e1;
-  border-radius: 8px;
-  width: 34px;
-  height: 34px;
-  font-weight: 850;
-  font-style: italic;
-}
+.marca {display:block;height:auto}
+.brand-name {padding-left:.8rem; border-left:1px solid #abc1dc;margin-left:.4rem;color:#00256c;font-size:1.14rem;font-weight:600}
 .links {
   display: flex;
   flex-wrap: wrap;
@@ -128,8 +109,8 @@ h3 {
   letter-spacing: -0.035em;
 }
 h1 {
-  font-size: clamp(2.35rem, 5.9vw, 4.8rem);
-  max-width: 16ch;
+  font-size: clamp(1.9rem, 4.7vw, 4.15rem);
+  max-width: 20ch;
 }
 h2 {
   font-size: clamp(1.4rem, 2.8vw, 2.05rem);
@@ -138,16 +119,20 @@ h3 {
   font-size: 1.18rem;
 }
 .hero {
-  background: #11263d;
+  background: radial-gradient(ellipse at 94% 170%,#00eaff 0%,#003ed8 35%,transparent 63%),linear-gradient(110deg,#001538 8%,#072967 96%);overflow:hidden;
   color: #f3f8ff;
 }
 .hero-in {
-  padding-block: clamp(3.25rem, 8vw, 6.8rem);
-  border-left: 4px solid #75d7c7;
+  padding-block: clamp(2.5rem, 5vw, 4.75rem);
+  border-left: 4px solid #00efff;
   padding-left: clamp(1.25rem, 3.8vw, 3.2rem);
 }
+.hero-in {position:relative;isolation:isolate}
+.emblema {position:absolute;width:19%;top:50%;right:6%;transform:translateY(-50%);z-index:-1;border-radius:26%;box-shadow:0 0 0 13px #ffffff14,0 0 0 14px #89f7ff45,0 0 0 40px #1163fc1f,0 0 0 41px #ffffff22,0 0 0 87px #0063e21a,0 0 0 88px #007eff6b,0 20px 42px #00153855}
+.hero .empresa {color:#62f6ff;font-size:.8rem;font-weight:700;letter-spacing:.14em;margin:0 0 1.15rem}
+.aviso {color:#435870;font-size:.92rem;margin-bottom:2rem;line-height:1.55}
 .hero p {
-  max-width: 56ch;
+  max-width: min(61ch, 66%);
   color: #d6e5ef;
   margin-top: 1.4rem;
   font-size: 1.13rem;
@@ -221,6 +206,7 @@ footer {
 footer .wrap {
   padding-block: 1.05rem;
 }
+@media(max-width:900px) { .emblema {display:none} .hero p {max-width:58ch} }
 @media (max-width: 680px) {
   .wrap {
     width: min(100% - 2rem, 1120px);
